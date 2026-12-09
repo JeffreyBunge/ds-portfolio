@@ -29,11 +29,11 @@ Coding
 - Python 
 - VBA
 
-My main focus currently is on the 'soft' skill of communication. I find that in my current role there are many obstacles that can be avoided with good communication skills. I work daily to empower my peers with assistance during Q&A sessions and general support in job tasks. These situations also allow me to work on my listening and collaboration skills (points I would like to improve on in regards to communication).
+My main focus currently is on the 'soft' skill of communication. I find that in my current role there are many obstacles that can be avoided with good communication skills. I work daily to empower my peers with assistance during Q&A sessions and general support in job tasks. These situations also allow me to work on my listening and collaboration skills (points I would like to improve on in regards to communication). 
 
 ## Projects
 
 Currently in progress projects:
 
-  - Phrase generator – Microsoft Excel VBA Macros tool for quick, consistent, and efficient communication ----- Expected Completion 12/2026
+  - Phrase generator – Microsoft Excel VBA Macros tool for quick, consistent, and efficient communication -- Allows the user to choose from a selection of reply lines, add 5 different phrases into a generalized email template and generate the email in excel - also has option to choose specific 'region' to send to and will select specific job titles and pull their emails from the Global Address List (GAL) and populate them in the 'To' line of the email----- Expected Completion 12/2026
 
