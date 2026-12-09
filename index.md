@@ -31,6 +31,15 @@ Coding
 
 My main focus currently is on the 'soft' skill of communication. I find that in my current role there are many obstacles that can be avoided with good communication skills. I work daily to empower my peers with assistance during Q&A sessions and general support in job tasks. These situations also allow me to work on my listening and collaboration skills (points I would like to improve on in regards to communication). 
 
+
+## Career Goal
+
+My current career goal is to begin working in an analysis capacity. I currently work on document and consumer credit application analysis but would like to move into analysis of systems or guidelines. I have identified that I have skills in attention to detail, compliance, and analytical thinking. These skills will assist me in completing my degree and currently assists me in my daily work. One of my current projects through my employer exposes me to real project experience and problem solving. 
+
+Communication is also an important part of any career and it is one of my goals to improve my presentation and interpersonal communication. I work daily on this by analyzing communication responses and crafting replies that most efficiently and effectively get my information across.
+
+I have a job posting of the role I am currently striving within my current employer (Data Scientist 1) and have identified many of the overlapping skills to my current role (consumer finance knowledge, analytical thinking, teamwork, communication/presentation) and continue to strengthen those areas. I have also identified my weaknesses such as communication in presenting or hard skills (advanced technical knowledge and Advanced degree being an asset I.E. Masters degree) and am working towards those goals. 
+
 ## Projects
 
 Currently in progress projects:
